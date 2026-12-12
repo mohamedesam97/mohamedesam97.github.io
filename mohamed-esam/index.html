@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mohamed Esam | محمد عصام</title>
+<meta name="claude:search" content="An Arabic portfolio website for a calligrapher and graphic designer. Visitors browse logos, calligraphy compositions, designs, wedding invitations and written pieces in a filterable gallery, page through detailed project slides, read about services and contact the artist on WhatsApp or Instagram. Deep emerald and lapis pages with gold geometric star patterns, sand-coloured sections and terracotta accents, like an artist studio site.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Aref+Ruqaa:wght@400;700&family=Reem+Kufi:wght@500;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--ink:#123c36;--deep:#0b2724;--lapis:#1f3a5f;--paper:light-dark(#f2e6cc,#10241f);--card:light-dark(#faf3e3,#163029);--txt:light-dark(#1a1410,#f2e6cc);--mute:light-dark(#5e5244,#bdb29b);--seal:#a8321f;--gold:#d4a94e;--on:#f2e6cc;--star:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80' viewBox='0 0 80 80'%3E%3Cg fill='none' stroke='%23d4a94e' stroke-width='1'%3E%3Cpath d='M21.6 21.6H58.4V58.4H21.6Z' transform='rotate(45 40 40)'/%3E%3Cpath d='M21.6 21.6H58.4V58.4H21.6Z'/%3E%3Cpath d='M0 0 14 14M80 0 66 14M0 80 14 66M80 80 66 66'/%3E%3C/g%3E%3C/svg%3E")}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--paper);color:var(--txt);font:16px/1.7 "IBM Plex Sans Arabic","Segoe UI",system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}img{max-width:100%;display:block}
+.band{padding-block:clamp(56px,7vw,110px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin-inline:auto}
+h1,h2,h3{margin:0;line-height:1.1;font-weight:700}
+h2{font-family:"Aref Ruqaa","Reem Kufi",serif;font-size:clamp(36px,5vw,54px)}
+.lead{color:var(--mute);max-width:62ch;margin:12px 0 0;font-size:17px}
+.pat{position:relative;isolation:isolate}.pat::before{content:'';position:absolute;inset:0;background:var(--star) 0 0/80px 80px;opacity:.08;z-index:-1;pointer-events:none}
+.orn{height:14px;background:linear-gradient(var(--gold),var(--gold)) center/100% 1px no-repeat,radial-gradient(circle,var(--gold) 3px,transparent 3.5px) center/28px 14px repeat-x;opacity:.75}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 24px;border-radius:999px;text-decoration:none;font-weight:600;border:1px solid transparent;font:inherit;font-weight:600;cursor:pointer}
+.btn.p{background:var(--seal);color:#fff}.btn.p:hover{background:#8f2918}
+.btn.g{background:transparent;color:inherit;border-color:color-mix(in srgb,currentColor 45%,transparent)}.btn.g:hover{border-color:var(--gold);color:var(--gold)}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:30;background:color-mix(in srgb,var(--deep) 94%,transparent);backdrop-filter:blur(8px);color:var(--on);border-bottom:1px solid color-mix(in srgb,var(--gold) 30%,transparent)}
+nav .in{display:flex;align-items:center;gap:22px;padding:8px max(5vw,16px);max-width:1340px;margin-inline:auto}
+.brand img{height:50px;width:auto}
+.links{display:flex;gap:22px;margin-inline-start:auto;font-size:15px}
+.links a{text-decoration:none;opacity:.85}.links a:hover{opacity:1;color:var(--gold)}
+nav .btn{min-height:42px;padding:0 18px;font-size:14px}
+@media(max-width:860px){.links{display:none}nav .btn{margin-inline-start:auto}}
+</style>
+<nav><div class="in">
+ <a class="brand" href="#top" aria-label="محمد عصام"><img src="img/sig-gold.png" alt="توقيع محمد عصام"></a>
+ <div class="links"><a href="#work">الأعمال</a><a href="#projects">مشاريع مختارة</a><a href="#services">الخدمات</a><a href="#about">عنّي</a><a href="#contact">تواصل</a></div>
+ <a class="btn p" href="https://wa.me/201097138820">اطلب تصميمك</a>
+</div></nav>
+
+<style>
+#top{background:radial-gradient(110% 90% at 80% 20%,#1a5048 0%,var(--ink) 45%,var(--deep) 100%);color:var(--on);overflow:hidden}
+.hero{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(28px,5vw,72px);align-items:center;min-height:min(84vh,760px)}
+.hero .k{font-family:"Reem Kufi",sans-serif;color:var(--gold);font-size:clamp(17px,2vw,21px)}
+.hero h1{font-family:"Aref Ruqaa",serif;font-size:clamp(56px,8vw,104px);line-height:1;margin:10px 0 4px}
+.hero p{max-width:48ch;opacity:.88;font-size:17.5px;margin:18px 0 0}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.stats{display:flex;flex-wrap:wrap;gap:clamp(20px,4vw,48px);margin-top:40px;padding-top:24px;border-top:1px solid color-mix(in srgb,var(--gold) 35%,transparent)}
+.stats b{display:block;font-family:"Reem Kufi",sans-serif;font-size:clamp(30px,4vw,42px);color:var(--gold);line-height:1.1}
+.stats span{font-size:14px;opacity:.8}
+.arch{position:relative;justify-self:center;width:min(100%,470px)}
+.arch .fr{aspect-ratio:655/773;border-radius:50% 50% 14px 14px/34% 34% 14px 14px;overflow:hidden;border:2px solid var(--gold);box-shadow:0 0 0 10px color-mix(in srgb,var(--gold) 12%,transparent),0 40px 80px -30px #000}
+.arch img{width:100%;height:100%;object-fit:cover;-webkit-mask-image:linear-gradient(to left,#000 70%,transparent 100%);mask-image:linear-gradient(to left,#000 75%,rgba(0,0,0,.35) 100%)}
+.arch::after{content:'';position:absolute;inset:-26px -26px auto auto;width:110px;height:110px;background:var(--star) 0 0/55px 55px;opacity:.55;border-radius:50%}
+@media(max-width:860px){.hero{grid-template-columns:minmax(0,1fr);min-height:0}.arch{order:-1;width:min(78%,360px)}}
+</style>
+<header id="top" class="band pat">
+ <div class="wrap hero">
+  <div>
+   <div class="k">خطّاط ومصمّم جرافيك</div>
+   <h1>محمد عصام</h1>
+   <p>شعارات وتكوينات ولوحات بالخط العربي، ودعوات أفراح بتكوين مخصوص للأسماء. بشتغل بخطوط الوسام والديواني والثلث والرقعة، وبحوّل الحرف لهوية تعبّر عن صاحبها.</p>
+   <div class="cta"><a class="btn p" href="#work">شوف الأعمال</a><a class="btn g" href="#contact">تواصل معايا</a></div>
+   <div class="stats">
+    <div><b>+10</b><span>سنين في التصميم</span></div>
+    <div><b>+50</b><span>شعار</span></div>
+    <div><b>+40</b><span>عميل في مصر وبرّه</span></div>
+   </div>
+  </div>
+  <div class="arch"><div class="fr"><img src="img/hero.webp" alt="محمد عصام وهو بيكتب بالقلم" fetchpriority="high"></div></div>
+ </div>
+</header>
+
+<style>
+#work .head{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:20px}
+.filters{display:flex;flex-wrap:wrap;gap:8px}
+.filters button{min-height:44px;padding:0 18px;border-radius:999px;border:1px solid color-mix(in srgb,var(--txt) 22%,transparent);background:transparent;color:var(--txt)}
+.filters button[aria-pressed=true]{background:var(--ink);color:var(--on);border-color:var(--ink)}
+.filters button span{opacity:.6;font-size:13px;margin-inline-start:6px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,210px),1fr));gap:18px;margin-top:34px}
+.tile{position:relative;border:0;padding:0;background:var(--card);border-radius:16px;overflow:hidden;box-shadow:0 18px 36px -24px rgba(0,0,0,.45);transition:transform .25s,box-shadow .25s;aspect-ratio:1/1}
+.tile img{width:100%;height:100%;object-fit:cover;transform:scale(1.03)}
+.tile:hover{transform:translateY(-4px);box-shadow:0 26px 44px -24px rgba(0,0,0,.55)}
+.tile i{position:absolute;inset-inline-start:10px;bottom:10px;font-style:normal;font-size:12.5px;padding:3px 10px;border-radius:999px;background:color-mix(in srgb,var(--deep) 82%,transparent);color:var(--on);opacity:0;transition:opacity .2s}
+.tile:hover i,.tile:focus-visible i{opacity:1}
+</style>
+<section id="work" class="band">
+ <div class="wrap">
+  <div class="head">
+   <div><h2>أبرز الأعمال</h2><p class="lead">مختارات من البورتفوليو. دوس على أي شغلة عشان تشوفها أكبر.</p></div>
+   <div class="filters" id="filters" role="group" aria-label="تصنيف الأعمال"></div>
+  </div>
+  <div class="grid" id="grid"></div>
+ </div>
+</section>
+
+<div class="orn" aria-hidden="true"></div>
+
+<style>
+#projects{background:var(--ink);color:var(--on)}
+#projects .lead{color:color-mix(in srgb,var(--on) 75%,transparent)}
+.ph{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:18px}
+.arrows{display:flex;gap:10px}
+.arrows button{width:48px;height:48px;border-radius:50%;border:1px solid color-mix(in srgb,var(--gold) 60%,transparent);background:transparent;color:var(--gold);font-size:22px;line-height:1}
+.arrows button:hover{background:var(--gold);color:var(--deep)}
+.track{display:flex;gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;margin-top:32px;padding-bottom:14px;scrollbar-color:var(--gold) transparent}
+.slide{flex:0 0 min(88%,820px);scroll-snap-align:start;margin:0}
+.slide button{display:block;border:0;padding:0;background:none;width:100%;border-radius:14px;overflow:hidden;box-shadow:0 24px 50px -26px #000}
+.slide img{width:100%;aspect-ratio:16/9;object-fit:cover}
+.slide figcaption{display:flex;justify-content:space-between;gap:12px;margin-top:12px;font-size:16px}
+.slide figcaption small{color:var(--gold);font-size:13.5px}
+</style>
+<section id="projects" class="band pat">
+ <div class="wrap">
+  <div class="ph">
+   <div><h2>مشاريع مختارة</h2><p class="lead">كل مشروع بتفاصيله: الشعار وألوانه، واللوحة وهي مطبوعة على براويز وملابس، والدعوة على الورق والموبايل.</p></div>
+   <div class="arrows"><button type="button" id="pv" aria-label="السابق">›</button><button type="button" id="nx" aria-label="التالي">‹</button></div>
+  </div>
+  <div class="track" id="track" tabindex="0" aria-label="مشاريع مختارة"></div>
+ </div>
+</section>
+
+<style>
+#services{background:var(--paper)}
+.svc{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:18px;margin-top:40px}
+.svc article{background:var(--card);border-radius:18px;overflow:hidden;display:flex;flex-direction:column}
+.svc .im{aspect-ratio:16/10;overflow:hidden}
+.svc .im img{width:100%;height:100%;object-fit:cover}
+.svc .bd{padding:20px 22px 24px}
+.svc h3{font-size:20px;font-weight:600;margin-bottom:8px;font-family:"Reem Kufi",sans-serif}
+.svc p{margin:0;color:var(--mute);font-size:15px}
+</style>
+<section id="services" class="band">
+ <div class="wrap">
+  <h2>الخدمات</h2>
+  <p class="lead">من فكرة على ورقة لحد ملف جاهز للطباعة أو النشر.</p>
+  <div class="svc">
+   <article><div class="im"><img src="img/logo-07.webp" alt="" loading="lazy"></div><div class="bd"><h3>شعارات</h3><p>شعار بالخط العربي يعبّر عن هوية النشاط، مع الألوان وتطبيقاته على المطبوعات والسوشيال.</p></div></article>
+   <article><div class="im"><img src="img/comp-02.webp" alt="" loading="lazy"></div><div class="bd"><h3>تكوينات بالخط العربي</h3><p>جُمل وعبارات في تكوينات مبتكرة ومتوازنة بخط الثلث، تنفع لوحات وطباعة على الملابس.</p></div></article>
+   <article><div class="im"><img src="img/design-04.webp" alt="" loading="lazy"></div><div class="bd"><h3>تصميمات بالخط العربي</h3><p>تصميمات تجمع الحرف مع الشكل واللون، للبراويز والهدايا والمنتجات.</p></div></article>
+   <article><div class="im"><img src="img/wed-01.webp" alt="" loading="lazy"></div><div class="bd"><h3>دعوات زفاف</h3><p>تكوين مخصوص متداخل لاسمين العروسين، وتصميم دعوة مطبوعة ونسخة للموبايل.</p></div></article>
+   <article><div class="im"><img src="img/kit-02.webp" alt="" loading="lazy"></div><div class="bd"><h3>كتابات</h3><p>اقتباسات وآيات قرآنية بخط الوسام والديواني، في تكوينات مختلفة ومتناسقة.</p></div></article>
+  </div>
+ </div>
+</section>
+
+<style>
+#about{background:var(--card)}
+.about{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(28px,5vw,72px);align-items:center}
+.pt{border-radius:50% 50% 16px 16px/30% 30% 16px 16px;overflow:hidden;border:2px solid var(--gold);aspect-ratio:565/648;max-width:420px}
+.pt img{width:100%;height:100%;object-fit:cover}
+.about p{font-size:17px;margin:16px 0 0;max-width:62ch}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:24px}
+.tags span{padding:8px 16px;border-radius:999px;background:var(--paper);font-size:14.5px;border:1px solid color-mix(in srgb,var(--gold) 45%,transparent)}
+@media(max-width:780px){.about{grid-template-columns:minmax(0,1fr)}.pt{max-width:320px}}
+</style>
+<section id="about" class="band">
+ <div class="wrap about">
+  <div class="pt"><img src="img/portrait.webp" alt="محمد عصام" loading="lazy"></div>
+  <div>
+   <h2>عنّي</h2>
+   <p>أنا محمد عصام، مهندس كهرباء وخطّاط ومصمّم جرافيك. متخصص في تصميم الشعارات والمخطوطات بالخط العربي، وفي التصميم بخطوط الوسام والديواني والثلث والرقعة.</p>
+   <p>اشتغلت على أكتر من 50 شعار، غير دعوات الأفراح المميزة بتكوين مخصوص متداخل للأسماء، ونفذت مخطوطات كتير بخطوط مختلفة. خبرتي في التصميم أكتر من 10 سنين، مع أكتر من 40 عميل جوّه مصر وبرّه.</p>
+   <div class="tags"><span>الوسام</span><span>الديواني</span><span>الثلث</span><span>الرقعة</span><span>هوية بصرية</span><span>دعوات أفراح</span></div>
+  </div>
+ </div>
+</section>
+
+<style>
+#contact{background:var(--deep);color:var(--on)}
+.ct{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:start}
+#contact .lead{color:color-mix(in srgb,var(--on) 75%,transparent)}
+.ways{display:grid;gap:12px;margin-top:28px}
+.way{display:flex;justify-content:space-between;align-items:center;gap:14px;padding:18px 22px;border-radius:12px;background:color-mix(in srgb,var(--on) 7%,transparent);border:1px solid color-mix(in srgb,var(--gold) 45%,transparent);text-decoration:none;font-size:17px}
+.way b{font-size:19px;color:var(--gold);font-weight:600}
+.way:hover{background:color-mix(in srgb,var(--on) 13%,transparent)}
+form{background:var(--ink);border-radius:16px;padding:clamp(20px,3vw,32px);display:grid;gap:14px;border:1px solid color-mix(in srgb,var(--gold) 25%,transparent)}
+label{display:grid;gap:6px;font-size:14px}
+input,select,textarea{font:inherit;font-size:16px;color:var(--on);background:color-mix(in srgb,var(--on) 8%,transparent);border:1px solid color-mix(in srgb,var(--on) 22%,transparent);border-radius:10px;padding:12px 14px;min-height:46px}
+select option{color:#111}
+textarea{min-height:110px;resize:vertical}
+form .btn{justify-self:start}form .btn.p{border:0}
+#msg{font-size:14px;color:var(--gold);min-height:1.4em;margin:0}
+@media(max-width:780px){.ct{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="contact" class="band pat">
+ <div class="wrap ct">
+  <div>
+   <h2>يلا نبدأ مشروعك</h2>
+   <p class="lead">ابعتلي فكرتك والمقاس والميعاد، وهرد عليك بالتفاصيل والتكلفة.</p>
+   <div class="ways">
+    <a class="way" href="https://wa.me/201097138820"><span>واتساب</span><b dir="ltr">+20 109 713 8820</b></a>
+    <a class="way" href="https://www.instagram.com/Mohamed_Esam.97/"><span>إنستجرام</span><b dir="ltr">@Mohamed_Esam.97</b></a>
+   </div>
+  </div>
+  <form id="f">
+   <label for="n">الاسم<input id="n" required autocomplete="name"></label>
+   <label for="s">نوع الخدمة<select id="s"><option>شعار</option><option>تكوين بالخط العربي</option><option>تصميم بالخط العربي</option><option>دعوة زفاف</option><option>كتابة / لوحة</option><option>حاجة تانية</option></select></label>
+   <label for="d">فكرتك<textarea id="d" required placeholder="مثلاً: شعار لمحل ورد اسمه..."></textarea></label>
+   <button class="btn p" type="submit">جهّز الرسالة</button>
+   <p id="msg" role="status"></p>
+   <a id="go" class="btn g" hidden href="https://wa.me/201097138820">ابعت على واتساب</a>
+  </form>
+ </div>
+</section>
+
+<style>
+footer{background:var(--deep);color:color-mix(in srgb,var(--on) 65%,transparent);border-top:1px solid color-mix(in srgb,var(--gold) 25%,transparent);padding:22px max(5vw,16px);font-size:14px}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px}
+footer img{height:44px;width:auto}
+</style>
+<footer><div class="wrap"><img src="img/sig-gold.png" alt=""><span>© محمد عصام — خط وتصميم</span><a href="#top">لأعلى</a></div></footer>
+
+<style>
+dialog{border:0;padding:0;background:transparent;max-width:min(94vw,1200px);max-height:92vh;color:var(--on)}
+dialog::backdrop{background:rgba(5,16,14,.9)}
+.lb{display:grid;gap:12px;justify-items:center}
+.lb img{max-height:80vh;width:auto;max-width:100%;border-radius:12px;box-shadow:0 30px 80px -20px #000}
+.lbbar{display:flex;align-items:center;gap:12px;width:100%;justify-content:space-between}
+.lbbar button{width:46px;height:46px;border-radius:50%;border:1px solid var(--gold);background:rgba(0,0,0,.35);color:var(--gold);font-size:22px;line-height:1}
+#cap{font-size:15px}
+</style>
+<dialog id="lb" aria-label="عرض العمل"><div class="lb"><img id="lbi" alt=""><div class="lbbar"><button type="button" id="lp" aria-label="السابق">›</button><span id="cap"></span><span style="display:flex;gap:10px"><button type="button" id="ln" aria-label="التالي">‹</button><button type="button" id="lx" aria-label="إغلاق">×</button></span></div></div></dialog>
+
+<script>
+{
+const cats={logo:'شعارات',comp:'تكوينات',design:'تصميمات',wed:'دعوات زفاف',kit:'كتابات'};
+const counts={logo:10,comp:10,design:8,wed:10,kit:10};
+const works=[];for(const c in counts)for(let i=1;i<=counts[c];i++)works.push({c,src:`img/${c}-${String(i).padStart(2,'0')}.webp`});
+const slides=[
+ [3,'شعار أهديك','logo'],[4,'شعار تروية','logo'],[5,'شعار هاء','logo'],[6,'شعار تلألأ','logo'],[7,'شعار السندباد','logo'],
+ [9,'فأحسنوا سكناها','comp'],[10,'من صبر ظفر','comp'],[11,'لا أبرح حتى أبلغ','comp'],[12,'تقاوم ما نحب وتتحمل ما تكره','comp'],[13,'على هذه الأرض ما يستحق الحياة','comp'],
+ [15,'ألم… أمل','design'],[16,'قهوة وصحبة','design'],[17,'كن أنت','design'],[18,'إن القلوب برغم البعد تتصل','design'],[19,'أزهو إذا لمحت عيناي عيناك','design'],
+ [21,'محمد ومروة','wed'],[22,'مصطفى ومنى','wed'],[23,'علي ومنة','wed'],[24,'كمال والشيماء','wed'],[25,'عمر وتسنيم','wed'],
+ [27,'نجنا مما نخاف · سيمر كل مر','kit'],[28,'سلام عليكم طبتم · أثر الفراشة لا يزول','kit'],[29,'وإن ضاقت فعند الله المتسع','kit'],[30,'لست مهزوماً ما دمت تقاوم','kit'],[31,'يا صاحب الهم إن الهم منفرج','kit'],[32,'وأن سعيه سوف يرى','kit']
+].map(([p,t,c])=>({src:`img/slide-${String(p).padStart(2,'0')}.webp`,t,c}));
+const grid=document.getElementById('grid'),fl=document.getElementById('filters'),track=document.getElementById('track');
+let cur='all',list=[],idx=0;
+const shown=()=>works.filter(w=>cur==='all'||w.c===cur);
+const draw=()=>{
+ const s=shown();
+ grid.innerHTML=s.map((w,i)=>`<button class="tile" type="button" data-i="${i}" aria-label="${cats[w.c]} ${i+1}"><img src="${w.src}" alt="${cats[w.c]}" loading="lazy"><i>${cats[w.c]}</i></button>`).join('');
+ fl.innerHTML=[['all','الكل',works.length],...Object.keys(cats).map(k=>[k,cats[k],counts[k]])].map(([k,t,n])=>`<button type="button" data-k="${k}" aria-pressed="${k===cur}">${t}<span>${n}</span></button>`).join('');
+};
+track.innerHTML=slides.map((s,i)=>`<figure class="slide"><button type="button" data-s="${i}" aria-label="${s.t}"><img src="${s.src}" alt="${s.t}" loading="lazy"></button><figcaption><span>${s.t}</span><small>${cats[s.c]}</small></figcaption></figure>`).join('');
+const lb=document.getElementById('lb'),lbi=document.getElementById('lbi'),cap=document.getElementById('cap');
+const show=()=>{const it=list[idx];lbi.src=it.src;lbi.alt=it.t||cats[it.c];cap.textContent=(it.t?it.t+' · ':'')+cats[it.c]+`  (${idx+1}/${list.length})`};
+const open=(l,i)=>{list=l;idx=i;show();try{lb.showModal()}catch(_){lb.setAttribute('open','')}};
+const step=d=>{idx=(idx+d+list.length)%list.length;show()};
+fl.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;cur=b.dataset.k;draw()});
+grid.addEventListener('click',e=>{const b=e.target.closest('.tile');if(b)open(shown(),+b.dataset.i)});
+track.addEventListener('click',e=>{const b=e.target.closest('[data-s]');if(b)open(slides,+b.dataset.s)});
+document.getElementById('lp').addEventListener('click',()=>step(-1));
+document.getElementById('ln').addEventListener('click',()=>step(1));
+document.getElementById('lx').addEventListener('click',()=>lb.close());
+lb.addEventListener('click',e=>{if(e.target===lb)lb.close()});
+lb.addEventListener('keydown',e=>{if(e.key==='ArrowLeft')step(1);if(e.key==='ArrowRight')step(-1)});
+const slideBy=d=>{const w=track.querySelector('.slide');if(w)track.scrollBy({left:d*(w.offsetWidth+20),behavior:'smooth'})};
+document.getElementById('nx').addEventListener('click',()=>slideBy(-1));
+document.getElementById('pv').addEventListener('click',()=>slideBy(1));
+track.addEventListener('keydown',e=>{if(e.key==='ArrowLeft'){e.preventDefault();slideBy(-1)}if(e.key==='ArrowRight'){e.preventDefault();slideBy(1)}});
+document.getElementById('f').addEventListener('submit',e=>{e.preventDefault();
+ const n=document.getElementById('n').value.trim(),sv=document.getElementById('s').value,d=document.getElementById('d').value.trim();
+ const a=document.getElementById('go');a.href='https://wa.me/201097138820?text='+encodeURIComponent(`السلام عليكم، أنا ${n}.\nالخدمة: ${sv}\nالفكرة: ${d}`);a.hidden=false;
+ document.getElementById('msg').textContent='رسالتك جاهزة، دوس على الزرار عشان تبعتها على واتساب.';});
+draw();
+}
+</script>
+</body>
+</html>
